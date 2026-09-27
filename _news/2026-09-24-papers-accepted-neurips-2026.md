@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 My paper '*Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes*' has been accepted at **NeurIPS** 2026!
+🎉 One paper, '*Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes*', has been accepted at **NeurIPS** 2026!
