@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🎖️ I have been recognized as a ['*Top Area Chair for the NeurIPS 2026 conference*'](https://neurips.cc/Conferences/2026/ProgramCommittee#top-ac)!
+🎖️ I have been recognized as a *Top Area Chair for the NeurIPS 2026 conference*!
